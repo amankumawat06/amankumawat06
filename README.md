@@ -53,7 +53,7 @@ In addition to my professional experience, I completed my **Bachelor of Computer
 ---
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/amankmwt_06) 
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/amankumawat_06) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-kumawat-8b3aaa343/)
 [![Twitter](https://img.shields.io/badge/Twitter-000000?logo=twitter&logoColor=white)](https://x.com/amankumawatt67)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amankumawat4507@gmail.com)
